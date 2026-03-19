@@ -1,0 +1,21 @@
+text,source,sentiment_category,sentiment_compound,uganda_specific
+"I first noticed a lump in my breast six months ago but was afraid to go to the hospital. When I finally went to the Uganda Cancer Institute, they told me it was stage III breast cancer. The treatment is expensive and I have to travel from Gulu district.",Awareness Campaign,Negative,-0.9349,True
+My mother was diagnosed with breast cancer last year. She had a mastectomy and is now on hormone therapy. The doctors at Mulago Hospital have been supportive but waiting times are long.,Community Health Worker,Negative,-0.2732,False
+I am a community health worker in Kampala. We are trying to educate women about breast self-examination but many are still reluctant to come for screening due to cultural beliefs.,Survivor,Negative,-0.3612,True
+The mobile screening van came to our village last month. I was examined and told I need further tests. I hope I can afford them. My sister died of breast cancer in 2020 because she waited too long.,Clinical Note,Negative,-0.7269,False
+"As a breast cancer survivor, I now volunteer to counsel newly diagnosed patients. The fear is real but with proper treatment at Uganda Cancer Institute, there is hope.",Patient,Negative,-0.743,True
+We need more awareness campaigns in local languages. Many women in rural areas don't understand English and think cancer is a death sentence.,Community Health Worker,Negative,-0.8402,False
+My wife was diagnosed at stage I because she went for screening when she felt something unusual. She had surgery and is doing well. Early detection saved her life.,Community Health Worker,Positive,0.5994,False
+The cost of chemotherapy is too high. I had to sell my land to pay for treatment. Government should subsidize cancer treatment.,Survivor,Negative,-0.7003,False
+"In the US, I had immediate access to mammography and genetic testing. My BRCA mutation was identified early and I opted for preventive mastectomy.",Clinical Note,Neutral,0.0,False
+The breast cancer support group in London meets weekly. We share experiences and coping strategies. The NHS covers all treatment costs.,Clinical Note,Negative,-0.128,False
+I was diagnosed in rural India. The nearest cancer center is 200km away. Many women here don't get diagnosed until it's too late.,Patient,Negative,-0.6597,False
+"Patient presents with palpable mass in left breast, 3cm diameter. Family history positive. Referred for mammography and possible biopsy. Stage II suspected.",Patient,Positive,0.4019,False
+Follow-up visit: Patient completed 6 cycles of chemotherapy. Tolerating well. Scheduled for radiation therapy next week. Prognosis good if compliant.,Clinical Note,Positive,0.6124,False
+Advanced breast cancer with bone metastases. Palliative care initiated. Family counseled about prognosis. Social work consulted for financial assistance.,Survivor,Neutral,-0.0516,False
+"Early detection saves lives. Perform breast self-examination monthly. If you notice any changes, visit your nearest health center immediately.",Awareness Campaign,Neutral,0.0,False
+"Breast cancer is not a death sentence. With timely diagnosis and proper treatment, survival is possible. Know the signs: lumps, skin changes, nipple discharge.",Community Health Worker,Negative,-0.3561,False
+Uganda Cancer Institute offers free breast cancer screening every October. Take charge of your health today.,Community Health Worker,Negative,-0.7579,True
+My doctor explained that obesity after menopause increases breast cancer risk. I'm working on losing weight and exercising regularly.,Survivor,Negative,-0.8442,False
+I stopped drinking alcohol after learning it increases breast cancer risk. Small changes can make a big difference.,Clinical Note,Negative,-0.8126,False
+My aunt had breast cancer so I know I'm at higher risk. I go for annual mammograms and do monthly self-exams.,Patient,Negative,-0.7579,False
